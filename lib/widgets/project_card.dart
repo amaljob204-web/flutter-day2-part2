@@ -33,18 +33,18 @@ class ProjectCard extends StatelessWidget {
             Container(
               height: 140,
               width: double.infinity, // Fill the full card width
-              color: Colors.blueGrey.shade100,
+              color: const Color.fromARGB(255, 0, 22, 32),
               child: Center(
                 child: Column(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     const Icon(Icons.image_outlined,
-                        size: 40, color: Colors.blueGrey),
+                        size: 40, color: Color.fromARGB(255, 100, 139, 96)),
                     const SizedBox(height: 8),
                     Text(
                       project.imageLabel,
                       style: const TextStyle(
-                        color: Colors.blueGrey,
+                        color: Color.fromARGB(255, 121, 96, 139),
                         fontWeight: FontWeight.w600,
                       ),
                     ),
@@ -75,7 +75,7 @@ class ProjectCard extends StatelessWidget {
                     project.description,
                     style: const TextStyle(
                       fontSize: 14,
-                      color: Colors.black54,
+                      color: Color.fromARGB(137, 0, 0, 0),
                       height: 1.5, // Line height for readability
                     ),
                   ),

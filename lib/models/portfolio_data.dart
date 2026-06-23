@@ -47,27 +47,27 @@ class Skill {
 
 class PortfolioData {
   // Personal Info
-  static const String name  = 'Alex Johnson';
-  static const String title = 'Flutter Developer & UI Designer';
+  static const String name  = 'Amal Job';
+  static const String title = 'Flutter Developer & Data Analyst';
   static const String intro =
       'I build beautiful, cross-platform apps using Flutter. '
       'Passionate about clean code, great UX, and open source.';
   static const String aboutMe =
-      "Hi! I'm Alex, a software developer with 3 years of experience building "
-      'mobile and web applications. I love solving real problems through elegant '
+      "Hi! I'm Amal, a Flutter developer with 5 years of experience building "
+      'mobile and web applications and Data analysis. I love solving real problems through elegant '
       'code and intuitive design. When I\'m not coding, you\'ll find me hiking '
       'or experimenting with new frameworks.';
 
   // Education
-  static const String degree         = 'B.Sc. Computer Science';
-  static const String university     = 'State University of Technology';
-  static const String graduationYear = '2021';
+  static const String degree         = 'B-Tech Computer Science';
+  static const String university     = 'Kalam Technical University';
+  static const String graduationYear = '2024';
 
   // Contact
-  static const String email    = 'dev.aneess@gmail.com';
-  static const String phone    = '+91 xxxxxxxxxx';
-  static const String linkedin = 'linkedin.com/in/aneesan';
-  static const String github   = 'github.com/erTesla';
+  static const String email    = 'amaljob204@gmail.com';
+  static const String phone    = '+91 7902403121';
+  static const String linkedin = 'linkedin.com/in/amaljob';
+  static const String github   = 'github.com/amaljob204-web';
 
   // Skills
   static const List<Skill> skills = [
@@ -150,5 +150,12 @@ class PortfolioData {
       description: 'Delivered three client projects: a restaurant ordering app, '
           'a church events app, and a personal finance tracker.',
     ),
+     Experience(
+      company: 'Beyond Data',
+      position: 'Senior Data Analyst',
+      duration: '2021 – 2026',
+      description: 'Analysed  Cyber data and Helping Indian Military for several Operations ',
+    ),
+
   ];
 }
