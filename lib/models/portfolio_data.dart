@@ -71,38 +71,33 @@ class PortfolioData {
 
   // Skills
   static const List<Skill> skills = [
-    Skill(name: 'Flutter',      category: 'Mobile'),
-    Skill(name: 'Dart',         category: 'Mobile'),
-    Skill(name: 'Firebase',     category: 'Backend'),
-    Skill(name: 'REST APIs',    category: 'Backend'),
-    Skill(name: 'React',        category: 'Web'),
-    Skill(name: 'HTML & CSS',   category: 'Web'),
-    Skill(name: 'Git & GitHub', category: 'Tools'),
-    Skill(name: 'Figma',        category: 'Design'),
+    Skill(name: 'Flutter',       category: 'Mobile Development'),
+    Skill(name: 'Dart',          category: 'Mobile Development'),
+    Skill(name: 'MongoDB',       category: 'Web Development'),
+    Skill(name: 'Express.js',    category: 'Web Development'),
+    Skill(name: 'React',         category: 'Web Development'),
+    Skill(name: 'Node.js',       category: 'Web Development'),
+    Skill(name: 'Data Analysis', category: 'Data Analytics'),
+    Skill(name: 'Python',        category: 'Data Analytics'),
+    Skill(name: 'Git & GitHub',  category: 'Tools'),
+    Skill(name: 'REST APIs',     category: 'Backend'),
   ];
 
   // Projects
   static const List<Project> projects = [
     Project(
-      title: 'TaskFlow',
-      description: 'A productivity app with task boards, reminders, and team '
-          'collaboration built with Flutter and Firebase.',
-      technologies: ['Flutter', 'Firebase', 'Hive'],
-      imageLabel: 'TaskFlow',
+      title: 'To-Do Lists App',
+      description: 'A task management application that helps users organize and '
+          'track their daily tasks with persistent storage and synchronization.',
+      technologies: ['Flutter', 'MongoDB', 'REST API'],
+      imageLabel: 'TodoApp',
     ),
     Project(
-      title: 'WeatherNow',
-      description: 'A real-time weather app that fetches data from OpenWeather '
-          'API and displays animated forecasts.',
-      technologies: ['Flutter', 'REST API', 'Provider'],
-      imageLabel: 'WeatherNow',
-    ),
-    Project(
-      title: 'ShopLite',
-      description: 'A lightweight e-commerce app with product listings, cart, '
-          'and a mock checkout flow.',
-      technologies: ['Flutter', 'Dart', 'SQLite'],
-      imageLabel: 'ShopLite',
+      title: 'Vehicle Rental System',
+      description: 'A comprehensive vehicle rental management system built using '
+          'object-oriented programming principles with booking, payment, and inventory management.',
+      technologies: ['Flutter', 'Dart', 'Firebase', 'OOP'],
+      imageLabel: 'VehicleRental',
     ),
     Project(
       title: 'Portfolio Website',
@@ -111,51 +106,23 @@ class PortfolioData {
       technologies: ['Flutter Web', 'Dart'],
       imageLabel: 'Portfolio',
     ),
-    Project(
-      title: 'FitTrack',
-      description: 'A fitness tracker that logs workouts, visualises progress '
-          'with charts, and sends daily reminders.',
-      technologies: ['Flutter', 'Firebase', 'fl_chart'],
-      imageLabel: 'FitTrack',
-    ),
-    Project(
-      title: 'NewsReader',
-      description: 'An RSS and news aggregator with category filters, '
-          'bookmarks, and offline reading support.',
-      technologies: ['Flutter', 'REST API', 'Bloc'],
-      imageLabel: 'NewsReader',
-    ),
   ];
 
   // Experience
   static const List<Experience> experiences = [
     Experience(
-      company: 'TechCorp Solutions',
-      position: 'Junior Flutter Developer',
-      duration: 'Jun 2023 – Present',
-      description: 'Building and maintaining cross-platform mobile apps for '
-          'enterprise clients. Led the migration of a legacy Android app to Flutter.',
-    ),
-    Experience(
-      company: 'StartUp Hub',
-      position: 'Mobile Intern',
-      duration: 'Jan 2023 – May 2023',
-      description: 'Developed UI components for a React Native app and wrote '
-          'unit tests using Jest. Assisted in Firebase integration.',
+      company: 'Cisco',
+      position: 'Virtual Internship',
+      duration: '2024',
+      description: 'Completed Cisco virtual internship program, gaining hands-on '
+          'experience with networking, cybersecurity, and IT infrastructure fundamentals.',
     ),
     Experience(
       company: 'Freelance',
-      position: 'Flutter Developer',
-      duration: '2021 – 2022',
-      description: 'Delivered three client projects: a restaurant ordering app, '
-          'a church events app, and a personal finance tracker.',
+      position: 'MERN Stack Developer',
+      duration: '2023 – Present',
+      description: 'Developing full-stack web applications using MongoDB, Express, '
+          'React, and Node.js. Building scalable, responsive web solutions for various clients.',
     ),
-     Experience(
-      company: 'Beyond Data',
-      position: 'Senior Data Analyst',
-      duration: '2021 – 2026',
-      description: 'Analysed  Cyber data and Helping Indian Military for several Operations ',
-    ),
-
   ];
 }
